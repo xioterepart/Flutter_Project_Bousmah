@@ -1,0 +1,14 @@
+# C:\Users\hp\OneDrive\Documents\lab11_flutter\smart_app_elboudadi\training\new_fruit.yaml
+
+# Set 'path' to the ABSOLUTE path of your main dataset folder (fruit_dataset)
+path: C:\Users\hp\OneDrive\Documents\lab11_flutter\smart_app_elboudadi\training\fruit_dataset
+
+# IMPORTANT: These paths must match the folder structure after running 'organize_kaggle.py'
+# The 'train' and 'val' entries are relative to the 'path' above.
+
+train: train/images
+val: val/images
+
+# Class Information (10 classes from the Kaggle dataset)
+nc: 10
+names: ['Banana', 'Jackfruit', 'Mango', 'Litchi', 'Hog Plum', 'Papaya', 'Grapes', 'Apple', 'Orange', 'Guava']
